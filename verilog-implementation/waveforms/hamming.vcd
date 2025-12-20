@@ -1,0 +1,123 @@
+$date
+	Sat Dec 20 02:04:45 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 7 ! corrected_code [6:0] $end
+$var reg 7 " code [6:0] $end
+$scope module syndrome $end
+$var wire 7 # data [6:0] $end
+$var wire 7 $ w2 [6:0] $end
+$var wire 3 % w1 [2:0] $end
+$var wire 7 & final_output [6:0] $end
+$scope module module1 $end
+$var wire 7 ' A [6:0] $end
+$var wire 3 ( wrong_bit_binary [2:0] $end
+$upscope $end
+$scope module module2 $end
+$var wire 3 ) wrong_bit_binary_in [2:0] $end
+$var wire 7 * wrong_bit_exact [6:0] $end
+$upscope $end
+$scope module module3 $end
+$var wire 7 + A [6:0] $end
+$var wire 7 , corrected_code [6:0] $end
+$var wire 7 - wrong_bit_exact [6:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1111111 -
+b1100110 ,
+b1100110 +
+b1111111 *
+b0 )
+b0 (
+b1100110 '
+b1100110 &
+b0 %
+b1111111 $
+b1100110 #
+b1100110 "
+b1100110 !
+$end
+#10
+b1111110 $
+b1111110 *
+b1111110 -
+b1 %
+b1 (
+b1 )
+b1100110 !
+b1100110 &
+b1100110 ,
+b1100111 "
+b1100111 #
+b1100111 '
+b1100111 +
+#20
+b1111101 $
+b1111101 *
+b1111101 -
+b10 %
+b10 (
+b10 )
+b1100110 !
+b1100110 &
+b1100110 ,
+b1100100 "
+b1100100 #
+b1100100 '
+b1100100 +
+#30
+b1111011 $
+b1111011 *
+b1111011 -
+b11 %
+b11 (
+b11 )
+b1100110 !
+b1100110 &
+b1100110 ,
+b1100010 "
+b1100010 #
+b1100010 '
+b1100010 +
+#40
+b1101111 $
+b1101111 *
+b1101111 -
+b101 %
+b101 (
+b101 )
+b1100110 !
+b1100110 &
+b1100110 ,
+b1110110 "
+b1110110 #
+b1110110 '
+b1110110 +
+#60
+b1110111 $
+b1110111 *
+b1110111 -
+b100 %
+b100 (
+b100 )
+b1100110 !
+b1100110 &
+b1100110 ,
+b1101110 "
+b1101110 #
+b1101110 '
+b1101110 +
+#70
